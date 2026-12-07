@@ -1,0 +1,36 @@
+{
+  "instances": [
+    {
+      "amount": 85000.0,
+      "transaction_hour": 2,
+      "day_of_week": "Monday",
+      "is_weekend": 0,
+      "is_night_transaction": 1,
+      "merchant_category": "Electronics",
+      "transaction_type": "Online",
+      "device_type": "Mobile",
+      "is_international": 1,
+      "distance_from_home_km": 1500.0,
+      "is_different_city": 1,
+      "customer_avg_amount": 3000.0,
+      "amount_to_avg_ratio": 28.33,
+      "transactions_last_24h": 5
+    },
+    {
+      "amount": 1500.0,
+      "transaction_hour": 11,
+      "day_of_week": "Monday",
+      "is_weekend": 0,
+      "is_night_transaction": 0,
+      "merchant_category": "Grocery",
+      "transaction_type": "POS",
+      "device_type": "POS Terminal",
+      "is_international": 0,
+      "distance_from_home_km": 5.0,
+      "is_different_city": 0,
+      "customer_avg_amount": 3000.0,
+      "amount_to_avg_ratio": 0.5,
+      "transactions_last_24h": 0
+    }
+  ]
+}
