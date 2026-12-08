@@ -12,7 +12,7 @@ def score(pred):
     if 'predicted_is_fraud_probs' in pred:
         for item in pred['predicted_is_fraud_probs']:
             if isinstance(item,dict) and str(item['label'])=='1': return float(item['prob'])
-    for labels, scores in [('classes','scores'),('labels','probabilities'),('predicted_is_fraud_labels','predicted_is_fraud_probs')]:
+    for labels, scores in [('classes','scores'),('labels','probabilities'),('predicted_is_fraud_labels','predicted_is_fraud_probs'),('is_fraud_values','is_fraud_probs')]:
         if labels in pred and scores in pred:
             for label,value in zip(pred[labels],pred[scores]):
                 if str(label)=='1': return float(value)
