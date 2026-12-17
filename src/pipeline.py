@@ -192,10 +192,22 @@ def classify_risk(row: dict) -> dict:
     row["prediction_timestamp"] = datetime.now(timezone.utc).isoformat()
 
     return row
+
+# encode to utf-8
+def encode_json(row): 
+    return json.dumps(row,default=str).encode()
     
 # main function
 def main():
-    options = PipelineOptions(streaming = True)
+    options = PipelineOptions(
+        streaming = True,
+        project = 'gcp-fraud-detection-1000',
+        region = 'us-central1',
+        runner = 'DataflowRunner',
+        temp_location = 'gs://temp_df_12172026/temp/',
+        staging_location = 'gs://temp_df_12172026/stg/',
+        job_name = 'fraud-detection-streaming-pipeline'
+    )
 
     # define beam pipeline
     with beam.Pipeline(options=options) as p:
